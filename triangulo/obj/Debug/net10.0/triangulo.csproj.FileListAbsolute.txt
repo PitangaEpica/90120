@@ -1,0 +1,14 @@
+C:\Users\Pietro\Documents\Projetos\triangulo\bin\Debug\net10.0\triangulo.exe
+C:\Users\Pietro\Documents\Projetos\triangulo\bin\Debug\net10.0\triangulo.deps.json
+C:\Users\Pietro\Documents\Projetos\triangulo\bin\Debug\net10.0\triangulo.runtimeconfig.json
+C:\Users\Pietro\Documents\Projetos\triangulo\bin\Debug\net10.0\triangulo.dll
+C:\Users\Pietro\Documents\Projetos\triangulo\bin\Debug\net10.0\triangulo.pdb
+C:\Users\Pietro\Documents\Projetos\triangulo\obj\Debug\net10.0\triangulo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pietro\Documents\Projetos\triangulo\obj\Debug\net10.0\triangulo.AssemblyInfoInputs.cache
+C:\Users\Pietro\Documents\Projetos\triangulo\obj\Debug\net10.0\triangulo.AssemblyInfo.cs
+C:\Users\Pietro\Documents\Projetos\triangulo\obj\Debug\net10.0\triangulo.csproj.CoreCompileInputs.cache
+C:\Users\Pietro\Documents\Projetos\triangulo\obj\Debug\net10.0\triangulo.dll
+C:\Users\Pietro\Documents\Projetos\triangulo\obj\Debug\net10.0\refint\triangulo.dll
+C:\Users\Pietro\Documents\Projetos\triangulo\obj\Debug\net10.0\triangulo.pdb
+C:\Users\Pietro\Documents\Projetos\triangulo\obj\Debug\net10.0\triangulo.genruntimeconfig.cache
+C:\Users\Pietro\Documents\Projetos\triangulo\obj\Debug\net10.0\ref\triangulo.dll
